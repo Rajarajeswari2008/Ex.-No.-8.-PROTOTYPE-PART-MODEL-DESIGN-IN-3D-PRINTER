@@ -22,10 +22,7 @@
 
 ### Step 5.:- select the Scale option for design scale according to build plate area and then after click the start option and select printing option standard as shown in below figure.
 
-
 ### Step 6.:- After completing all settings then click the Slice option and export the file in gcode format.
-
-
 ### Step 7.:- After generating the gcode format then follow the these instruction as shown in below figure.
 ###   1.	Switch on the 3d printer.
 ###   2.	Place your Pen drive in USB.
@@ -36,9 +33,8 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-```
-<img width="1410" height="736" alt="image" src="https://github.com/user-attachments/assets/7eb61fe3-1e09-4911-878f-3b9f4aa0aece" />
-```
+<img width="1920" height="994" alt="image" src="https://github.com/user-attachments/assets/79382f1f-be7a-4caa-9cd4-1e2f5ff6afbe" />
+
 ### Name: RAJARAJESWARI S
 ### Register Number: 26012172
 
