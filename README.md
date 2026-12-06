@@ -36,8 +36,9 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+```
 <img width="1410" height="736" alt="image" src="https://github.com/user-attachments/assets/7eb61fe3-1e09-4911-878f-3b9f4aa0aece" />
-
+```
 ### Name: RAJARAJESWARI S
 ### Register Number: 26012172
 
